@@ -68,6 +68,8 @@ curl -X GET "http://localhost:5000/roll?sides=6&rolls=3"
 
 ### 5. Observe Tracing Output
 
+<img src="https://github.com/barbaria888/Opentelemetry-In-Action/blob/main/otel-collector-works.png" >
+
 Go back to the terminal running the Flask application. You will see JSON telemetry output printed directly to your console, including details such as:
 - **Trace ID** and **Span ID**
 - **Attributes**: HTTP method, target endpoint, status code, user agent, etc.
