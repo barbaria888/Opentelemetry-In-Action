@@ -1,4 +1,4 @@
-# Hands-on-Lab: Automated Instrumentation with OpenTelemetry
+# Automated Instrumentation with OpenTelemetry
 
 This repository contains the code and instructions for the hands-on lab on automated instrumentation using OpenTelemetry with a Flask application.
 
